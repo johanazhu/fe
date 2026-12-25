@@ -177,7 +177,7 @@ export function createElement(type, config, children) {
 }
 ```
 
-至于 [ReactElement]() 工厂方法的代码就是返回一个对象
+至于 `ReactElement` 工厂方法的代码就是返回一个对象
 
 ```javascript
 const ReactElement = function (type, key, ref, self, source, owner, props) {

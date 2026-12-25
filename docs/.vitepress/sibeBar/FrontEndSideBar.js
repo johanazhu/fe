@@ -203,7 +203,7 @@ export default function FrontEndSideBar() {
                 },
                 {
                     text: '面试向我看齐',
-                    link: '/Interview/talk',
+                    link: '/Interview/talk/',
                 },
             ],
         },

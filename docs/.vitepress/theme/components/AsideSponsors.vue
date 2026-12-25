@@ -8,7 +8,7 @@ const random = Math.floor(Math.random() * 3 + 1)
             <section class="vp-sponsor-section">
                 <div class="VPSponsorsGrid vp-sponsor-grid mini" data-vp-grid="1">
                     <div class="vp-sponsor-grid-item">
-                        <a class="vp-sponsor-grid-link" href="/About/sponsor/" rel="sponsored noopener">
+                        <a class="vp-sponsor-grid-link" href="/About/sponsor" rel="sponsored noopener">
                             <article class="vp-sponsor-grid-box">
                                 <h4 class="visually-hidden">Sponsor</h4>
                                 <span class="vp-sponsor-grid-text">赞助位</span>
@@ -37,7 +37,7 @@ const random = Math.floor(Math.random() * 3 + 1)
                 <div class="VPSponsorsGrid vp-sponsor-grid mini" data-vp-grid="1">
                     <div class="vp-sponsor-grid-item">
                         <a class="vp-sponsor-grid-link"
-                            href="http://anyaihub.com/?utm_source=fe.azhubaby.com&utm_medium=referral" target="_blank"
+                            href="https://anyaihub.com/?utm_source=fe.azhubaby.com&utm_medium=referral" target="_blank"
                             rel="sponsored noopener">
                             <article class="vp-sponsor-grid-box">
                                 <h4 class="visually-hidden">AnyAIHub</h4>

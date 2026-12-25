@@ -11,7 +11,7 @@ export default function HTTPSideBar() {
                 },
                 {
                     text: 'JQuery',
-                    link: '/Read/code/JQuery',
+                    link: '/Read/code/Jquery',
                 },
                 {
                     text: 'Redux',

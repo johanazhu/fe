@@ -89,11 +89,11 @@ export default function ArmorySideBar() {
             items: [
                 {
                     text: 'DevOps',
-                    link: '/DevOps',
+                    link: '/DevOps/',
                 },
                 {
                     text: 'Nginx',
-                    link: '/DevOps/Nginx',
+                    link: '/DevOps/Nginx/',
                 },
                 {
                     text: 'Nginx 常用命令及配置',

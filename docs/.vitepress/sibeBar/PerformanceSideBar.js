@@ -7,7 +7,7 @@ export default function PerformanceSideBar() {
             items: [
                 {
                     text: '常见面试题',
-                    link: '/Performance/面试题/',
+                    link: '/Performance/面试题',
                 },
             ],
         },

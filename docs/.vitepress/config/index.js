@@ -1,12 +1,16 @@
 // 必须最先加载 .env，保证后续模块读取到的 process.env 已就绪
 import './env';
 import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { withPwa } from "@vite-pwa/vitepress";
 import { defineConfig } from "vitepress";
 import themeConfig from "./themeConfig";
 import { pwa } from '../script/pwa';
-import { head, title, description } from './head';
+import { head, title, socialTitle, description } from './head';
 
+const SITE_URL = 'https://fe.azhubaby.com';
+const DOCS_DIR = resolve(process.cwd(), 'docs');
 const links = []
 
 // vitepress 的 lastUpdated 会为每个 md 单独 spawn 一次 git log，
@@ -40,6 +44,50 @@ function collectLastUpdated() {
 
 const lastUpdatedMap = collectLastUpdated()
 
+function buildCanonicalUrl(relativePath) {
+    if (!relativePath || relativePath === 'index.md') return `${SITE_URL}/`
+    const normalized = relativePath
+        .replace(/(^|\/)index\.md$/, '$1')
+        .replace(/\.md$/, '.html')
+    const encoded = normalized
+        .split('/')
+        .map((seg) => encodeURIComponent(seg))
+        .join('/')
+    return `${SITE_URL}/${encoded}`
+}
+
+function extractPageDescription(relativePath, pageTitle) {
+    if (!relativePath || relativePath === 'index.md') return description
+    try {
+        const raw = readFileSync(resolve(DOCS_DIR, relativePath), 'utf8')
+        const body = raw
+            .replace(/^---[\s\S]*?---\s*/m, '')
+            .replace(/```[\s\S]*?```/g, ' ')
+            .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+            .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+            .replace(/<[^>]+>/g, ' ')
+            .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+            .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+            .replace(/^#{1,6}\s+.*$/gm, ' ')
+            .replace(/^>\s?/gm, '')
+            .replace(/[`*_~|]/g, '')
+            .replace(/\s+/g, ' ')
+            .trim()
+        const label = pageTitle && pageTitle !== title ? `${pageTitle} — ${title}` : title
+        if (!body) {
+            return `${label}：前端知识体系与面试核心笔记，系统整理关键概念、实现原理与高频考点。`
+        }
+        const prefix = pageTitle && !body.startsWith(pageTitle) ? `${pageTitle}：` : ''
+        const combined = `${prefix}${body}`
+        if (combined.length >= 60) {
+            return combined.length > 150 ? `${combined.slice(0, 149)}…` : combined
+        }
+        return `${combined} — ${title}前端知识体系与面试笔记。`
+    } catch {
+        return description
+    }
+}
+
 export default withPwa(
     defineConfig({
         title,
@@ -70,8 +118,32 @@ export default withPwa(
         // 关闭 vitepress 逐页 git log，改用上方批量收集 + transformPageData 注入
         lastUpdated: false,
         transformPageData(pageData) {
+            const updates = {}
             const ts = lastUpdatedMap.get(pageData.relativePath)
-            if (ts) return { lastUpdated: ts }
+            if (ts) updates.lastUpdated = ts
+            if (!pageData.frontmatter?.description && pageData.relativePath !== '404.md') {
+                updates.description = extractPageDescription(pageData.relativePath, pageData.title)
+            }
+            return updates
+        },
+        transformHead({ pageData }) {
+            if (pageData.isNotFound || pageData.relativePath === '404.md') return []
+            const canonicalUrl = buildCanonicalUrl(pageData.relativePath)
+            const pageTitle =
+                pageData.relativePath === 'index.md'
+                    ? socialTitle
+                    : pageData.title
+                        ? `${pageData.title} | ${title}`
+                        : socialTitle
+            const pageDesc = pageData.description || description
+            return [
+                ['link', { rel: 'canonical', href: canonicalUrl }],
+                ['meta', { property: 'og:url', content: canonicalUrl }],
+                ['meta', { property: 'og:title', content: pageTitle }],
+                ['meta', { property: 'og:description', content: pageDesc }],
+                ['meta', { property: 'twitter:title', content: pageTitle }],
+                ['meta', { property: 'twitter:description', content: pageDesc }],
+            ]
         },
         // sitemap https://github.com/vuejs/vitepress/issues/520
         // https://github.com/maomao1996/daily-notes/issues/39
@@ -83,25 +155,5 @@ export default withPwa(
                     lastmod: pageData.lastUpdated
                 })
         },
-        // buildEnd: async ({ outDir }) => {
-        //     const sitemap = new SitemapStream({ hostname: 'https://fe.azhubaby.com/' })
-        //     const writeStream = createWriteStream(resolve(outDir, 'sitemap.xml'))
-        //     sitemap.pipe(writeStream)
-        //     links.forEach((link) => sitemap.write(link))
-        //     sitemap.end()
-        //     await new Promise((r) => writeStream.on('finish', r))
-        // },
-        // https://vitepress.dev/reference/site-config#transformhead
-        // 等待官方完善
-        // async transformHead({ pageData }) {
-        //     const head = []
-
-        //     head.push(['meta', { property: 'og:title', content: pageData.frontmatter.title }])
-        //     head.push(['meta', { property: 'og:description', content: pageData.frontmatter.description }])
-
-        //     return head
-        // }
     })
-    // https://github.com/vuejs/vitepress/issues/883
-    // application/ld+json 暂停等待官方支持
 );

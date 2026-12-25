@@ -54,7 +54,7 @@ export default function FrontEndBasicSideBar() {
                 },
                 {
                     text: 'CSS渲染以及优化策略',
-                    link: '/Basic/CSS/CSS渲染以及优化策略',
+                    link: '/Performance/页面渲染层面优化',
                 },
                 {
                     text: 'CSS3新特性',
