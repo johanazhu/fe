@@ -77,7 +77,7 @@ export default function handler(request, response) {
 
 ## 连接 git
 
-与 [实战：如何将 Express API 部署到 Vercel](https://fe.azhubaby.com/node/express/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html) 流程一致
+与 [实战：如何将 Express API 部署到 Vercel](./实战：如何将%20Express%20API%20部署到%20Vercel.md) 流程一致
 
 ## 再次部署
 
