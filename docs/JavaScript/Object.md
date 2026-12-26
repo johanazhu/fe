@@ -115,7 +115,7 @@ var obj2 = Object.create(null); // obj2 不继承任何属性和方法
 var obj3 = Object.create(Object.prototype); // 与 {} 和 new Object() 一个意思
 ```
 
-更多内容，可查看这篇 [Object.create](./Object.create.md)
+更多内容，可查看这篇 [Object.create](./Object-create.md)
 
 之所以将 new 和 Object.create 单独拿出来说，是因为两则都是比较重要的知识点，非一两句就能说明白
 

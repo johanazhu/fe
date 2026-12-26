@@ -51,7 +51,7 @@
                 [
                     ['对象直接量'],
                     [{ title: '🔥关键字 new',  link:'/JavaScript/new做了什么' }],
-                    [{ title: '🔥Object.create',  link:'/JavaScript/Object.create' }],
+                    [{ title: '🔥Object.create',  link:'/JavaScript/Object-create' }],
                 ]
             ],
         ],
@@ -204,7 +204,7 @@
 
 在对对象有所了解后，我们知道了 JavaScript 中的「对象」具有多种涵义，它既包括了 Object、Function、Array 等内置对象，也包括宿主对象，自定义对象
 
-既然如此，我们就从内置构造函数  [Object](./Object.md) 讲起，从属性讲到方法，再从创建对象到拷贝对象。其中创建对象方法中的  [new](./new做了什么.md) 、[Object.create](./Object.create.md) 单开一文进行阐述，[拷贝对象](./拷贝的秘密.md)也非一两句能说明白，所以亦会写篇文章介绍
+既然如此，我们就从内置构造函数  [Object](./Object.md) 讲起，从属性讲到方法，再从创建对象到拷贝对象。其中创建对象方法中的  [new](./new做了什么.md) 、[Object.create](./Object-create.md) 单开一文进行阐述，[拷贝对象](./拷贝的秘密.md)也非一两句能说明白，所以亦会写篇文章介绍
 
 而从 JavaScript 中的绝大多数“元素”是对象（除了null、undefined之外）为契机，思考这是为什么。原因是 JavaScript 是基于原型继承的语言，从而了解[原型](./原型.md)以及[继承](./继承.md)（我们在 new 中也会提及原型）。在继承一文中，画原型链关系图时，对 `Function.__proto__ === Function.prototype` 此关系感到疑惑，并对原型链的源头是谁感到好奇，到底是谁在继承的源头，所以就有了 [JavaScript 中的始皇](./JavaScript中的始皇.md) 一文
 

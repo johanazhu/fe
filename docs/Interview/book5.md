@@ -16,7 +16,7 @@ function create(proto) {
 }
 ```
 
-相关文章：[Object.create](../JavaScript/Object.create)
+相关文章：[Object.create](../JavaScript/Object-create)
 
 
 

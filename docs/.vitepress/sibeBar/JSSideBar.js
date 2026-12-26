@@ -50,7 +50,7 @@ export default function JSSideBar() {
                 },
                 {
                     text: 'Object.create',
-                    link: '/JavaScript/Object.create',
+                    link: '/JavaScript/Object-create',
                 },
                 {
                     text: '拷贝的秘密',
@@ -145,7 +145,7 @@ export default function JSSideBar() {
                 },
                 {
                     text: '0.1加0.2为什么不等于0.3',
-                    link: '/JavaScript/原理/0.1加0.2为什么不等于0.3',
+                    link: '/JavaScript/原理/0点1加0点2为什么不等于0点3',
                 },
                 {
                     text: '图片懒加载',

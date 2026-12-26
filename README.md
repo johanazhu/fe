@@ -12,7 +12,7 @@
 - [深入理解JavaScript——Object（对象）](https://fe.azhubaby.com/JavaScript/Object.html)
 - [深入理解JavaScript——new 做了什么](https://fe.azhubaby.com/JavaScript/new做了什么.html)
 
-- [深入理解JavaScript——Object.create](https://fe.azhubaby.com/JavaScript/Object.create.html)
+- [深入理解JavaScript——Object.create](https://fe.azhubaby.com/JavaScript/Object-create.html)
 - [深入理解JavaScript——拷贝的秘密](https://fe.azhubaby.com/JavaScript/拷贝的秘密.html)
 
 - [深入理解JavaScript——原型](https://fe.azhubaby.com/JavaScript/原型.html)
