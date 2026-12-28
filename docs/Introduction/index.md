@@ -22,7 +22,7 @@
         right: [
             [{ title: 'ES6 面试题',  link:'/ES6/面试题/' }],
             [{ title: 'ES6 知识点',  link:'/ES6/' }],
-            [{ title: '🔥Promise', link:'/ES6/Promise/' }],
+            [{ title: '🔥Promise', link:'/ES6/Promise/Promise' }],
         ],
     },
     { title:'✅React',  link:'/React/',

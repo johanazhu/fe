@@ -8,7 +8,7 @@
 >
 > 3，任何在我 35 岁之后诞生的科技是违反自然规律要遭天谴的！
 
-笔者像以往一样关注着 docker，从 18 年初识 docker，到现在能自行打包上传 docker，想说 docker 确实能简便部署。本章会简单介绍一下 docker，从它的[基本介绍](./docker基本介绍.md)，到[如何安装](如何安装docker.md)，再到[常见命令](./docker常见命令.md)，了解下 docker 的基本介绍，再来说说它的[实现原理](./docker的原理.md)。就 [dockerfile](./dockerfile指令.md) 进行讲解，以及 [docker compose](./docker-compose.md) 是什么。最后再通过实战来检验，如[构建自己的镜像](./实战：构建自己的镜像.md)，[dockerfile 的最小实践](./实战：dockerfile最小实践.md)，[docker-jenkins](./实战：docker-jenkins.md)
+笔者像以往一样关注着 docker，从 18 年初识 docker，到现在能自行打包上传 docker，想说 docker 确实能简便部署。本章会简单介绍一下 docker，从它的[基本介绍](/Docker/docker基本介绍)，到[如何安装](/Docker/如何安装docker)，再到[常见命令](/Docker/docker常见命令)，了解下 docker 的基本介绍，再来说说它的[实现原理](/Docker/docker的原理)。就 [dockerfile](/Docker/dockerfile指令) 进行讲解，以及 [docker compose](/Docker/docker-compose) 是什么。最后再通过实战来检验，如[构建自己的镜像](/Docker/实战：构建自己的镜像)，[dockerfile 的最小实践](/Docker/实战：dockerfile最小实践)，[docker-jenkins](/Docker/实战：docker-jenkins)
 
 ## 推荐教程/课程
 

@@ -39,7 +39,7 @@
 - [深入理解JavaScript——函数式编程](https://fe.azhubaby.com/JavaScript/函数式编程.html)
 - [深入理解JavaScript——垃圾回收机制](https://fe.azhubaby.com/JavaScript/垃圾回收机制.html)
 - [深入理解JavaScript——数组](https://fe.azhubaby.com/JavaScript/Array.html)
-- [深入理解JavaScript——循环都到这儿](https://fe.azhubaby.com/JavaScript/循环都到这儿.html)
+- [深入理解JavaScript——循环都到这儿](https://fe.azhubaby.com/JavaScript/循环都来这儿.html)
 - [深入理解JavaScript——字符串](https://fe.azhubaby.com/JavaScript/String.html)
 
 

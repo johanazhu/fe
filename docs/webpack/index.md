@@ -9,19 +9,19 @@
 
 这章我不会讲很多，对前端而言，工程化做的最多的就是**配置**，之后就是优化，其他像手写 webpack、原理之类，浅尝辄止
 
-[工程化、Babel、AST](./工程化、Babel、AST)
+[工程化、Babel、AST](/webpack/工程化、Babel、AST)
 
-[loader以及原理解析](./loader以及原理解析)
+[loader以及原理解析](/webpack/loader以及原理解析)
 
-[手写plugin](./手写plugin)
+[手写plugin](/webpack/手写plugin)
 
-[手写webpack](./手写webpack)
+[手写webpack](/webpack/手写webpack)
 
-[webpack其他文章](./webpack其他文章)
+[webpack其他文章](/webpack/webpack其他文章)
 
 以及最重要的一个：
 
-[webpack 面试题](./面试题/)
+[webpack 面试题](/webpack/面试题/)
 
 
 

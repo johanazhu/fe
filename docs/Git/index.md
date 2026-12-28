@@ -50,7 +50,7 @@
 - 获取远程仓库最新的代码，`git pull origin master`
 - 将本地仓库的文件推送至远程仓库，`git push origin master`
 
-而比较复杂的可以看这篇——[git工作流程](./git工作流程.md)
+而比较复杂的可以看这篇——[git工作流程](/Git/git工作流程)
 
 ### 四种状态
 

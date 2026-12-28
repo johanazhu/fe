@@ -9,22 +9,22 @@
     // download:true,
         link:'/BackEnd/',
         left:[
-            [{ title: 'Ruby',  link:'./Ruby/' },[
+            [{ title: 'Ruby',  link:'/BackEnd/Ruby/' },[
                 ['rails']
             ]],
-            [{ title: 'Goland',  link:'./Go/' }],
-            [{ title: 'Python', link:'./Python/' },[
+            [{ title: 'Goland',  link:'/BackEnd/Go/' }],
+            [{ title: 'Python', link:'/BackEnd/Python/' },[
                 ['Flask'],
                 ['Django']
             ]],
         ],
         right:[
             ['数据库',[
-                [{ title: 'Mysql', link:'./Mysql'}],
-                [{ title: 'Postgresql', link:'./Postgresql'}],
-                [{ title: 'MongoDB', link:'./MongoDB'}],
-                [{ title: 'SQLite', link:'./SQLite'}],
-                 [{ title: 'Redis', link:'./Redis'}],
+                [{ title: 'Mysql', link:'/BackEnd/Mysql'}],
+                [{ title: 'Postgresql', link:'/BackEnd/Postgresql'}],
+                [{ title: 'MongoDB', link:'/BackEnd/MongoDB'}],
+                [{ title: 'SQLite', link:'/BackEnd/SQLite'}],
+                 [{ title: 'Redis', link:'/BackEnd/Redis'}],
             ]],
             // ['内存'],
             // ['进程线程'],
@@ -34,30 +34,30 @@
     {title:'共同知识点',
         left:[
             [{ title: 'HTTP 协议', link:'/HTTP/'}],
-            [{ title: 'Session', link:'./session与JWT'}],
-            [{ title: 'RESTful', link:'./RESTful'}]
+            [{ title: 'Session', link:'/BackEnd/session与JWT'}],
+            [{ title: 'RESTful', link:'/BackEnd/RESTful'}]
         ]
     },
     {title:'全栈开发者'}
 ]" />
 
-在 前端学习完之后，学习 [Node](../Node/)，对后端有所认知后，去了解其他语言，例如 Ruby、Go、Python 等
+在 前端学习完之后，学习 [Node](/Node/)，对后端有所认知后，去了解其他语言，例如 Ruby、Go、Python 等
 
-[session 与 JWT](./session与JWT)
+[session 与 JWT](/BackEnd/session与JWT)
 
-[Web API 设计](./RESTful)
+[Web API 设计](/BackEnd/RESTful)
 
-[HTTP 协议](../HTTP/)
+[HTTP 协议](/HTTP/)
 
 ## 数据库
 
-- [Mysql](./Mysql)
+- [Mysql](/BackEnd/Mysql)
 
-- [Postgresql](./Postgresql)
+- [Postgresql](/BackEnd/Postgresql)
 
-- [MongoDB](./MongoDB)
+- [MongoDB](/BackEnd/MongoDB)
 
-- [SQLite](./SQLite)
+- [SQLite](/BackEnd/SQLite)
 
-- [Redis](./Redis)
+- [Redis](/BackEnd/Redis)
 
