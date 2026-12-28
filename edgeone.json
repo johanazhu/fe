@@ -14,6 +14,476 @@
       "source": "/JavaScript/%E5%8E%9F%E7%90%86/0.1%E5%8A%A00.2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E7%AD%89%E4%BA%8E0.3.html",
       "destination": "/JavaScript/%E5%8E%9F%E7%90%86/0%E7%82%B91%E5%8A%A00%E7%82%B92%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E7%AD%89%E4%BA%8E0%E7%82%B93.html",
       "statusCode": 301
+    },
+    {
+      "source": "/HTTP是什么.html",
+      "destination": "/HTTP/HTTP%E6%98%AF%E4%BB%80%E4%B9%88.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP%E6%98%AF%E4%BB%80%E4%B9%88.html",
+      "destination": "/HTTP/HTTP%E6%98%AF%E4%BB%80%E4%B9%88.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/RESTful.html",
+      "destination": "/BackEnd/RESTful.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Redis.html",
+      "destination": "/BackEnd/Redis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Mysql.html",
+      "destination": "/BackEnd/Mysql.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/session与JWT.html",
+      "destination": "/BackEnd/session%E4%B8%8EJWT.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/session%E4%B8%8EJWT.html",
+      "destination": "/BackEnd/session%E4%B8%8EJWT.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/SQLite.html",
+      "destination": "/BackEnd/SQLite.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/TCPIP协议及网络分层模型.html",
+      "destination": "/HTTP/TCPIP%E5%8D%8F%E8%AE%AE%E5%8F%8A%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82%E6%A8%A1%E5%9E%8B.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/TCPIP%E5%8D%8F%E8%AE%AE%E5%8F%8A%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82%E6%A8%A1%E5%9E%8B.html",
+      "destination": "/HTTP/TCPIP%E5%8D%8F%E8%AE%AE%E5%8F%8A%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82%E6%A8%A1%E5%9E%8B.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/MongoDB.html",
+      "destination": "/BackEnd/MongoDB.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Postgresql.html",
+      "destination": "/BackEnd/Postgresql.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Postgres.html",
+      "destination": "/BackEnd/Postgresql.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Go/",
+      "destination": "/BackEnd/Go/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Python/",
+      "destination": "/BackEnd/Python/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Ruby/",
+      "destination": "/BackEnd/Ruby/",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTPS.html",
+      "destination": "/HTTP/HTTPS.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP历史.html",
+      "destination": "/HTTP/HTTP%E5%8E%86%E5%8F%B2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP%E5%8E%86%E5%8F%B2.html",
+      "destination": "/HTTP/HTTP%E5%8E%86%E5%8F%B2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP状态码.html",
+      "destination": "/HTTP/HTTP%E7%8A%B6%E6%80%81%E7%A0%81.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP%E7%8A%B6%E6%80%81%E7%A0%81.html",
+      "destination": "/HTTP/HTTP%E7%8A%B6%E6%80%81%E7%A0%81.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP缓存.html",
+      "destination": "/HTTP/HTTP%E7%BC%93%E5%AD%98.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTTP%E7%BC%93%E5%AD%98.html",
+      "destination": "/HTTP/HTTP%E7%BC%93%E5%AD%98.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/三次握手和四次挥手.html",
+      "destination": "/HTTP/%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%E5%92%8C%E5%9B%9B%E6%AC%A1%E6%8C%A5%E6%89%8B.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%E5%92%8C%E5%9B%9B%E6%AC%A1%E6%8C%A5%E6%89%8B.html",
+      "destination": "/HTTP/%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%E5%92%8C%E5%9B%9B%E6%AC%A1%E6%8C%A5%E6%89%8B.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/node/express/实战：如何将 Express API 部署到 Vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/node/express/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/如何将 Express API 部署到 Vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Read/code/JQuery.html",
+      "destination": "/Read/code/Jquery.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/JavaScript/循环都到这儿.html",
+      "destination": "/JavaScript/%E5%BE%AA%E7%8E%AF%E9%83%BD%E6%9D%A5%E8%BF%99%E5%84%BF.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/JavaScript/%E5%BE%AA%E7%8E%AF%E9%83%BD%E5%88%B0%E8%BF%99%E5%84%BF.html",
+      "destination": "/JavaScript/%E5%BE%AA%E7%8E%AF%E9%83%BD%E6%9D%A5%E8%BF%99%E5%84%BF.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/BackEnd/Postgres.html",
+      "destination": "/BackEnd/Postgresql.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/TypeScript/",
+      "destination": "/JavaScript/TypeScript/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Interview/talk.html",
+      "destination": "/Interview/talk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/DevOps.html",
+      "destination": "/DevOps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/DevOps/Nginx.html",
+      "destination": "/DevOps/Nginx/",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/面试题.html",
+      "destination": "/React/%E9%9D%A2%E8%AF%95%E9%A2%98/",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/%E9%9D%A2%E8%AF%95%E9%A2%98.html",
+      "destination": "/React/%E9%9D%A2%E8%AF%95%E9%A2%98/",
+      "statusCode": 301
+    },
+    {
+      "source": "/JavaScript/数组.html",
+      "destination": "/JavaScript/Array.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/JavaScript/%E6%95%B0%E7%BB%84.html",
+      "destination": "/JavaScript/Array.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/ReactRedux.html",
+      "destination": "/React/%E7%94%9F%E6%80%81/ReactRedux.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/ReactRouter.html",
+      "destination": "/React/%E7%94%9F%E6%80%81/ReactRouter.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/从Redux说起，到手写，再到状态管理.html",
+      "destination": "/React/%E7%94%9F%E6%80%81/%E4%BB%8ERedux%E8%AF%B4%E8%B5%B7%EF%BC%8C%E5%88%B0%E6%89%8B%E5%86%99%EF%BC%8C%E5%86%8D%E5%88%B0%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/%E4%BB%8ERedux%E8%AF%B4%E8%B5%B7%EF%BC%8C%E5%88%B0%E6%89%8B%E5%86%99%EF%BC%8C%E5%86%8D%E5%88%B0%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86.html",
+      "destination": "/React/%E7%94%9F%E6%80%81/%E4%BB%8ERedux%E8%AF%B4%E8%B5%B7%EF%BC%8C%E5%88%B0%E6%89%8B%E5%86%99%EF%BC%8C%E5%86%8D%E5%88%B0%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/手写自定义HooksS.html",
+      "destination": "/React/%E6%89%8B%E5%86%99%E8%87%AA%E5%AE%9A%E4%B9%89Hooks.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/React/%E6%89%8B%E5%86%99%E8%87%AA%E5%AE%9A%E4%B9%89HooksS.html",
+      "destination": "/React/%E6%89%8B%E5%86%99%E8%87%AA%E5%AE%9A%E4%B9%89Hooks.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/NPM包管理器.html",
+      "destination": "/Node/%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/NPM%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8.html",
+      "destination": "/Node/%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/JavaScript/book9.html",
+      "destination": "/Interview/book9.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Performance/面试题/",
+      "destination": "/Performance/%E9%9D%A2%E8%AF%95%E9%A2%98.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Performance/%E9%9D%A2%E8%AF%95%E9%A2%98/",
+      "destination": "/Performance/%E9%9D%A2%E8%AF%95%E9%A2%98.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Koa2/源码分析.html",
+      "destination": "/Node/Koa2/%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Koa2/%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90.html",
+      "destination": "/Node/Koa2/%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Linux/Shell.html",
+      "destination": "/Linux/shell%E5%91%BD%E4%BB%A4%E5%A4%A7%E5%85%A8.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Flutter/",
+      "destination": "/WebApp/Flutter/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Flutter/Widget.html",
+      "destination": "/WebApp/Flutter/Widget.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Flutter/FlutterTeach.html",
+      "destination": "/WebApp/Flutter/FlutterTeach.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Flutter/Bloc.html",
+      "destination": "/WebApp/Flutter/Bloc.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/BackEnd/Nginx/",
+      "destination": "/DevOps/Nginx/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Nginx/",
+      "destination": "/DevOps/Nginx/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/",
+      "destination": "/Node/Express.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Express/",
+      "destination": "/Node/Express.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Redis.html",
+      "destination": "/BackEnd/Redis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Mysql.html",
+      "destination": "/BackEnd/Mysql.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/MongoDB.html",
+      "destination": "/BackEnd/MongoDB.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Restful.html",
+      "destination": "/BackEnd/RESTful.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Go/",
+      "destination": "/BackEnd/Go/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Python/",
+      "destination": "/BackEnd/Python/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Ruby/",
+      "destination": "/BackEnd/Ruby/",
+      "statusCode": 301
+    },
+    {
+      "source": "/MiniApp/",
+      "destination": "/WebApp/MiniApp/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ReactNative/",
+      "destination": "/WebApp/ReactNative/",
+      "statusCode": 301
+    },
+    {
+      "source": "/WeChat/",
+      "destination": "/WebApp/WeChat/",
+      "statusCode": 301
+    },
+    {
+      "source": "/CSS/",
+      "destination": "/Basic/CSS/",
+      "statusCode": 301
+    },
+    {
+      "source": "/CSS/grid.html",
+      "destination": "/Basic/CSS/grid.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/CSS/Flex.html",
+      "destination": "/Basic/CSS/flex.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTML/",
+      "destination": "/Basic/HTML/",
+      "statusCode": 301
+    },
+    {
+      "source": "/HTML/SEO.html",
+      "destination": "/Basic/HTML/SEO.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Jquery/",
+      "destination": "/Basic/JQuery/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Koa2/",
+      "destination": "/Node/Koa2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/DevOps/如果我有一台服务器，我会怎么部署.html",
+      "destination": "/Linux/%E5%A6%82%E6%9E%9C%E6%88%91%E6%9C%89%E4%B8%80%E5%8F%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%8C%E6%88%91%E4%BC%9A%E6%80%8E%E4%B9%88%E9%83%A8%E7%BD%B2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/DevOps/%E5%A6%82%E6%9E%9C%E6%88%91%E6%9C%89%E4%B8%80%E5%8F%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%8C%E6%88%91%E4%BC%9A%E6%80%8E%E4%B9%88%E9%83%A8%E7%BD%B2.html",
+      "destination": "/Linux/%E5%A6%82%E6%9E%9C%E6%88%91%E6%9C%89%E4%B8%80%E5%8F%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%8C%E6%88%91%E4%BC%9A%E6%80%8E%E4%B9%88%E9%83%A8%E7%BD%B2.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/BackEnd/Nginx/常用命令及配置.html",
+      "destination": "/DevOps/Nginx/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%8A%E9%85%8D%E7%BD%AE.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/BackEnd/Nginx/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%8A%E9%85%8D%E7%BD%AE.html",
+      "destination": "/DevOps/Nginx/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%8A%E9%85%8D%E7%BD%AE.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Nginx/常用命令及配置.html",
+      "destination": "/DevOps/Nginx/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%8A%E9%85%8D%E7%BD%AE.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Nginx/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%8A%E9%85%8D%E7%BD%AE.html",
+      "destination": "/DevOps/Nginx/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%8A%E9%85%8D%E7%BD%AE.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/session与JWT.html",
+      "destination": "/BackEnd/session%E4%B8%8EJWT.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/session%E4%B8%8EJWT.html",
+      "destination": "/BackEnd/session%E4%B8%8EJWT.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/实战：如何将 Express API 部署到 Vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9A%E5%A6%82%E4%BD%95%E5%B0%86%20Express%20API%20%E9%83%A8%E7%BD%B2%E5%88%B0%20Vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/实战：serverless-vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9Aserverless-vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Node/Express/%E5%AE%9E%E6%88%98%EF%BC%9Aserverless-vercel.html",
+      "destination": "/Node/%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%AE%9E%E6%88%98%EF%BC%9Aserverless-vercel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Git/常见命令.html",
+      "destination": "/Git/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/Git/%E5%B8%B8%E8%A7%81%E5%91%BD%E4%BB%A4.html",
+      "destination": "/Git/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4.html",
+      "statusCode": 301
     }
   ]
 }
