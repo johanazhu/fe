@@ -25,7 +25,7 @@
     "fabric-pure-browser": "^5.1.0",
     "jsdom": "^24.1.3",
     "markdown-it-mathjax3": "^4.3.2",
-    "ua-parser-js": "2.0.10"
+    "ua-parser-js": "2.0.11"
   },
   "engines": {
     "node": ">=24"
